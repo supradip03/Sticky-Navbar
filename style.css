@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.top-container{
+    background-image: url("https://images.unsplash.com/photo-1548092372-0d1bd40894a3?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    height: 100vh;
+    background-size: cover;
+    color: white;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+    letter-spacing: 2px;
+}
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 1rem;
+    position: fixed;
+    width: 100%;
+    padding: 5px;
+    box-sizing: border-box;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+ul{
+    display: flex;
+}
+a{
+    text-decoration: none;
+    font-family: cursive;
+    color: black;
+}
+li{
+    margin:0 10px;
+    list-style-type: none;
+}
+p{
+    margin: 50px 5%;
+    font-family: sans-serif;
+}
+a:hover{
+    color: red;
+}
+.active{
+    background-color: black;
+}
+.active a{
+    color: #fff;
+}
+.active a:hover{
+    color: red;
+}
